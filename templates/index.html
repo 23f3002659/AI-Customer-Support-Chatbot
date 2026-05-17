@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Customer Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="chat-container">
+
+        <h1>AI Customer Support</h1>
+
+        <div class="chat-box" id="chat-box">
+
+            <div class="bot-message">
+                Hello! How can I help you today?
+            </div>
+
+        </div>
+        <div class="upload-section">
+
+    <input type="file" id="pdf-file">
+
+    <button onclick="uploadPDF()">
+        Upload PDF
+    </button>
+
+</div>
+
+        <div class="input-area">
+
+            <input type="text" id="user-input" placeholder="Type your message...">
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

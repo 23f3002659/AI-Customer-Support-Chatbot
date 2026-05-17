@@ -1,0 +1,25 @@
+Company Name: TechNova Solutions
+
+Services:
+- AI Chatbot Development
+- Cloud Solutions
+- Mobile App Development
+- Web Development
+- AI Automation
+
+Working Hours:
+Monday to Friday
+9 AM to 6 PM
+
+Contact:
+support@technova.com
++91 9876543210
+
+Pricing:
+Basic chatbot plan starts at $100/month.
+
+Refund Policy:
+Refunds available within 7 days.
+
+Location:
+Hyderabad, India
